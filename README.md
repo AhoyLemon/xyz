@@ -17,7 +17,7 @@
 
 [![Projects](https://img.shields.io/badge/Projects-36-black?style=for-the-badge)](https://github.com/AhoyLemon?tab=repositories)
 [![Upcoming Conferences](https://img.shields.io/badge/Upcoming%20Conferences-2-black?style=for-the-badge)](https://ahoylemon.xyz/talks.html#upcoming)
-[![Previous Conferences](https://img.shields.io/badge/Previous%20Conferences-70-black?style=for-the-badge)](https://ahoylemon.xyz/talks.html#previous)
+[![Previous Conferences](https://img.shields.io/badge/Previous%20Conferences-71-black?style=for-the-badge)](https://ahoylemon.xyz/talks.html#previous)
 
 ---
 
